@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0",
+  "merkleRoot": "f33a0b8d56e03b78aa7606e4a1b33a50ddb60da1d373577562cc7f6c3c1d9eda",
+  "merkleLeafCount": 3,
+  "recordCount": 3,
+  "memoryCore": [
+    {
+      "id": "MEMORIAIA_GENESIS_V1",
+      "sequence": 0,
+      "timestamp": "2026-01-01T00:00:00.000Z",
+      "authoritySource": "passive_system_process",
+      "entityType": "system_init",
+      "payload": {
+        "created_by": "system",
+        "event": "GENESIS",
+        "version": "1.0.0"
+      },
+      "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "recordHash": "a10f2da7727a6dc796c3abf518e8defbf6565380f65fa56a76af38dca4243fc2",
+      "keyEpoch": null,
+      "encryptionVersion": null,
+      "rawPayload": "{\"created_by\":\"system\",\"event\":\"GENESIS\",\"version\":\"1.0.0\"}"
+    },
+    {
+      "id": "fictional-record-1",
+      "sequence": 1,
+      "timestamp": "2026-01-02T00:00:00.000Z",
+      "authoritySource": "explicit_user_action",
+      "entityType": "memory",
+      "payload": {
+        "text": "Entirely fictional data."
+      },
+      "prevHash": "a10f2da7727a6dc796c3abf518e8defbf6565380f65fa56a76af38dca4243fc2",
+      "recordHash": "b57b6597bc6860d2fc49417d5e3dbe569d118c412f34ed27200eabd021af6ae9",
+      "keyEpoch": null,
+      "encryptionVersion": null,
+      "rawPayload": "{\"text\":\"Entirely fictional data.\"}"
+    },
+    {
+      "id": "fictional-record-2",
+      "sequence": 2,
+      "timestamp": "2026-01-03T00:00:00.000Z",
+      "authoritySource": "explicit_user_action",
+      "entityType": "memory",
+      "payload": {},
+      "prevHash": "b57b6597bc6860d2fc49417d5e3dbe569d118c412f34ed27200eabd021af6ae9",
+      "rawPayload": "fictional-opaque-ciphertext-not-authenticated",
+      "encryptionVersion": 1,
+      "recordHash": "dada3d24a123731f31bad7a36eefcc0f516eba26635b603b62af86f3cbf3a23a",
+      "keyEpoch": 0
+    }
+  ]
+}
